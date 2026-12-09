@@ -11,24 +11,11 @@
 
 ---
 
-### Contributes 贡献 
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=William-Trader&theme=github_dark" alt="profile details" />
-</p>
-
-<p align="center">
-  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=William-Trader&theme=github_dark&utcOffset=8" alt="productive time" />
-  <img height="150" src="https://streak-stats.demolab.com?user=William-Trader&theme=github-dark&hide_border=true" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
-</p>
+### Contributes 贡献
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/William-Trader/William-Trader/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/William-Trader/William-Trader/output/snake.svg" alt="contribution snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/William-Trader/William-Trader/main/contrib/panel-dark.svg" />
+    <img src="https://raw.githubusercontent.com/William-Trader/William-Trader/main/contrib/panel-light.svg" width="840" alt="contributions: 653 total, 634 commits, 18 active repos, 32 stars, 53-week heatmap, language split" />
   </picture>
 </p>

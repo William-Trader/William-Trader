@@ -1,0 +1,46 @@
+name: Update Contribution Panel
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/gen_contrib_panel.py"
+      - ".github/workflows/contrib-panel.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contrib-panel
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate panel SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/gen_contrib_panel.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add contrib/*.svg
+          if git diff --cached --quiet; then
+            echo "panel unchanged, nothing to commit"
+          else
+            git commit -m "chore: update contribution panel"
+            git push
+          fi

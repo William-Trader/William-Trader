@@ -1,5 +1,8 @@
-<h1 align="center">William Chou</h1>
+<h1 align="center">William Chou</h1>    
 
+<p align="center">
+  <b>Knowledge remains theory until put into practice.</b><br/>
+  最重要的永远是实践，而不是理论。
 <p align="center">
   <b>It takes both a structural breakthrough and the perseverance to see it endure.</b><br/>
   我们需要的是结构性的突破，以及持之以恒的坚持。
